@@ -18,15 +18,15 @@ Each viewing would consist of:
 
 Objectives:
 
-[ ] View a list of all scheduled viewings
-[ ] Filter viewings by property address
-[ ] Add a new viewing to the list
-[ ] Remove a viewing from the list
-[ ] Filter viewings by status with quick filter button
+- [ ] View a list of all scheduled viewings
+- [ ] Filter viewings by property address
+- [ ] Add a new viewing to the list
+- [ ] Remove a viewing from the list
+- [ ] Filter viewings by status with quick filter button
 
 Bonus:
 
-[ ] Sort viewings by date and time
+- [ ] Sort viewings by date and time
 
 
 ## Setup
