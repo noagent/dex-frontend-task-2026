@@ -1,29 +1,35 @@
-# dex-frontend-task-2026
+# Dexters – Frontend Engineer Task
 
-This template should help get you started developing with Vue 3 in Vite.
+## Intro
 
-## Recommended IDE Setup
+Hello there and welcome to the Frontend Engineer task for Dexters! We are looking forward in seeing how you problem-solve, implement the task and how you work alongside another Frontend engineer in the given time frame.
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## The Task
 
-## Recommended Browser Setup
+The product manager has come to you with a new feature request from the business. The business needs a way to display viewings in an organised manner for their managers. 
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+Each viewing would consist of:
 
-## Type Support for `.vue` Imports in TS
+1. Property Address
+2. Date and Time of Viewing
+3. Name of the Agent
+4. Status of the Viewing (Scheduled, Completed, Cancelled)
+5. Notes
 
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
+Objectives:
 
-## Customize configuration
+[ ] View a list of all scheduled viewings
+[ ] Filter viewings by property address
+[ ] Add a new viewing to the list
+[ ] Remove a viewing from the list
+[ ] Filter viewings by status with quick filter button
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+Bonus:
 
-## Project Setup
+[ ] Sort viewings by date and time
+
+
+## Setup
 
 ```sh
 npm install
@@ -33,22 +39,4 @@ npm install
 
 ```sh
 npm run dev
-```
-
-### Type-Check, Compile and Minify for Production
-
-```sh
-npm run build
-```
-
-### Run Unit Tests with [Vitest](https://vitest.dev/)
-
-```sh
-npm run test:unit
-```
-
-### Lint with [ESLint](https://eslint.org/)
-
-```sh
-npm run lint
 ```
