@@ -1,9 +1,7 @@
 <script lang="ts" setup>
 import { onMounted, ref } from 'vue';
 import { mockViewingsResponse } from '@/mock/viewings.ts';
-import ViewingFilter from '@/components/Viewing/ViewingFilter.vue';
 import type { ViewingItem } from '@/types/viewings.ts';
-import ViewingAdd from '@/components/Viewing/ViewingAdd.vue';
 import ViewingList from '@/components/Viewing/ViewingList.vue';
 
 const viewingsData = ref<ViewingItem[]>([]);
@@ -24,14 +22,12 @@ onMounted(() => {
 
     <section>
       <h2>Filter Viewings</h2>
-      <!-- TODO: Implement ViewingFilter component -->
-      <ViewingFilter />
+      <!-- TODO: Implement Filtering -->
     </section>
 
     <section>
       <h2>Add Viewing</h2>
-      <!-- TODO: Implement ViewingAdd component -->
-      <ViewingAdd />
+      <!-- TODO: Implement Add Viewing -->
     </section>
 
     <section>

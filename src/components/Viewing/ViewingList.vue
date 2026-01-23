@@ -1,9 +1,23 @@
 <script lang="ts" setup></script>
 
 <template>
-  <div>
-    <!-- TODO: Add ViewingItem component for each viewing in v-for loop -->
-  </div>
+  <table>
+    <thead>
+      <tr>
+        <th>Viewing ID</th>
+        <th>Property</th>
+        <th>Date</th>
+        <th>Agent</th>
+        <th>Status</th>
+        <th>Notes</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
 </template>
 
 <style scoped>
